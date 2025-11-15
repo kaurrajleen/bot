@@ -1,0 +1,9 @@
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "gunicorn api:flask_app",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
